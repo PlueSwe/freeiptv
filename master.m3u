@@ -883,9 +883,9 @@ https://live.miracleonline.org/hls/miracle1.m3u8
 http://185.19.191.171:8090/NRK1/index.m3u8
 #EXTINF:-1 tvg-id="SVTBarnSVT24.se@SD" tvg-logo="https://i.imgur.com/uMEwuTH.png" group-title="🇸🇪 Sverige · IPTV-org · Undefined",SVT Barn/SVT24 (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls
-#EXTINF:-1 tvg-id="SVT1.se@HD" tvg-logo="https://i.imgur.com/j6KusQX.png" group-title="🇸🇪 Sverige · IPTV-org · Undefined",SVT1 HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="SVT1.se@HD" tvg-logo="https://i.imgur.com/ci0wMnc.png" group-title="🇸🇪 Sverige · IPTV-org · Undefined",SVT1 HD (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
-#EXTINF:-1 tvg-id="SVT2.se@HD" tvg-logo="https://i.imgur.com/pGWvCxp.png" group-title="🇸🇪 Sverige · IPTV-org · Undefined",SVT2 HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="SVT2.se@HD" tvg-logo="https://i.imgur.com/qgZpqEx.png" group-title="🇸🇪 Sverige · IPTV-org · Undefined",SVT2 HD (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-id="ThePetCollective.us@Sweden" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="🇸🇪 Sverige · IPTV-org · Family",The Pet Collective Sweden (720p)
 https://the-pet-collective-international-se.samsung.wurl.tv/playlist.m3u8
@@ -5999,6 +5999,8 @@ https://jmp2.uk/stvp-IN46000184H
 https://jmp2.uk/stvp-IN3600005NF
 #EXTINF:-1 channel-id="IN2400001L0-in" tvg-id="IN2400001L0" tvg-chno="2135" tvg-name="Life+Style" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2400001L0_20260623T015224SQUARE.png" group-title="India",Life+Style
 https://jmp2.uk/stvp-IN2400001L0
+#EXTINF:-1 channel-id="IN3900003LA-in" tvg-id="IN3900003LA" tvg-chno="1537" tvg-name="Malai Murasu Seithikal" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900003LA_20260623T015237SQUARE.png" group-title="India",Malai Murasu Seithikal
+https://jmp2.uk/stvp-IN3900003LA
 #EXTINF:-1 channel-id="IN3900022KR-in" tvg-id="IN3900022KR" tvg-chno="1266" tvg-name="Mark Rober TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900022KR_20260623T015245SQUARE.png" group-title="India",Mark Rober TV
 https://jmp2.uk/stvp-IN3900022KR
 #EXTINF:-1 channel-id="INBD4700014DU-in" tvg-id="INBD4700014DU" tvg-chno="1915" tvg-name="MAVTV Motorsports" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD4700014DU_20260623T015231SQUARE.png" group-title="India",MAVTV Motorsports
